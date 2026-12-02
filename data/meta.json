@@ -1,10 +1,10 @@
 {
-  "scraped_at": "2026-11-01T12:46:13+00:00",
+  "scraped_at": "2026-12-02T01:15:35+00:00",
   "total_guides": 696,
   "total_countries": 27,
   "links_checked": 255,
-  "links_valid": 179,
-  "link_validity_rate": 0.702,
+  "links_valid": 178,
+  "link_validity_rate": 0.698,
   "classified_official": 225,
   "classified_derived": 331,
   "unclassified": 140
